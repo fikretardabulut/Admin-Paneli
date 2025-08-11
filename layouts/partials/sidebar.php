@@ -17,7 +17,7 @@
         <li class="menu-item <?php echo ($route === 'kontrol-paneli') ? 'active' : ''; ?>">
             <a href="kontrol-paneli" class="menu-link">
                 <i class="menu-icon tf-icons bx bx-home"></i>
-                <div data-i18n="Dashboard">Panel Ana Ekranı</div>
+                <div data-i18n="Dashboard">Kontrol Paneli</div>
             </a>
         </li>
 

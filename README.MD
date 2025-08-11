@@ -11,7 +11,7 @@ Bu dosya, web uygulamasının Kontrol Paneli sayfasının temel yapısını içe
 - **İletişim:** ardablt2099@gmail.com 
 - **Oluşturulma Tarihi:** 2025-08-11  
 - **Son Güncelleme:** 2025-08-11  
-- **Versiyon:** 1.0
+- **Versiyon:** 1.0.1
 
 ---
 
