@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 640 180" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">CatenaSoft - Internet Hizmetleri</title>
+
+  <defs>
+    <!-- Renkler -->
+    <linearGradient id="gradBlue" x1="0" x2="1">
+      <stop offset="0" stop-color="#3b6ef2"/>
+      <stop offset="1" stop-color="#3753d8"/>
+    </linearGradient>
+    <linearGradient id="gradPurple" x1="0" x2="1">
+      <stop offset="0" stop-color="#696cff"/>
+      <stop offset="1" stop-color="#5a5ed9"/>
+    </linearGradient>
+
+    <!-- Gölge -->
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+
+    <!-- Kullanıcı simgesi -->
+    <g id="userSilhouette">
+      <circle cx="0" cy="-6" r="10"/>
+      <path d="M-16,18c0-8 6-14 22-14s22 6 22 14v6H-16z"/>
+    </g>
+  </defs>
+
+  <style>
+    :root{
+      --text-dark: #0f2b3d;
+      --muted: #6b7280;
+    }
+    .mark-group { filter: url(#softShadow); }
+    .left-shape { fill: url(#gradBlue); }
+    .right-shape { fill: url(#gradPurple); }
+    .inner-cut { fill: #ffffff; opacity: 0.95; }
+    .brand { font-family: "Public Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; font-weight:700; fill: var(--text-dark); }
+    .subtitle { font-size: 18px; fill: var(--muted); font-weight:500; letter-spacing:0.2px; }
+  </style>
+
+  <!-- Sol simge -->
+  <g class="mark-group" transform="translate(-20,26)">
+    <g transform="translate(0,0) rotate(-15)">
+      <rect x="0" y="0" width="84" height="84" rx="18" ry="18" class="left-shape"/>
+    </g>
+    <g transform="translate(60,0) rotate(15)">
+      <rect x="0" y="0" width="84" height="84" rx="18" ry="18" class="right-shape"/>
+    </g>
+    <g transform="translate(34,12)">
+      <rect x="0" y="0" width="56" height="56" rx="12" ry="12" class="inner-cut"/>
+      <g transform="translate(28,28) scale(1.4) translate(-0,-2)" fill="#ffffff" opacity="0.12">
+        <use href="#userSilhouette"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Metin -->
+  <g transform="translate(150,60)">
+    <text x="0" y="47" font-size="85" class="brand">
+      <tspan fill="#274b79">Catena</tspan>
+      <tspan fill="#696cff" x="275">Soft</tspan>
+    </text>
+  </g>
+
+  <rect x="0" y="0" width="150" height="150" fill="none" pointer-events="none" aria-hidden="true"/>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</svg>
