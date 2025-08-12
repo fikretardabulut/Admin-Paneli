@@ -8,7 +8,7 @@ ob_start();
 <div class="container-xxl flex-grow-1 container-p-y">
     <h4 class="fw-bold py-3 mb-4"><span class="text-muted fw-light">Ayarlar /</span> Sistem Ayarları</h4>
     <form action="/ayarlar/sirket-bilgileri" method="post">
-        <div class="row" id="sistemAyarlari">
+        <div class="row" id="sirketBilgileri">
             <div class="col-md-12">
                 <div class="card mb-4">
                     <h5 class="card-header">Şirket Bilgileri</h5>

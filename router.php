@@ -1,6 +1,8 @@
 <?php
 $route = $_GET['route'] ?? 'kontrol-paneli';
 
+// Dil kodunu dışarıda tutalım
+$code = $_GET['code'] ?? null;
 switch ($route) {
     // Dashboard
     case 'kontrol-paneli':
@@ -20,6 +22,17 @@ switch ($route) {
     case 'dil-yerellestirme':
         $page_title = "Dil & Yerelleştirme";
         $content_file = __DIR__ . "/modules/dil-yerellestirme/index.php";
+        break;
+
+    case 'dil-yerellestirme-edit':
+        $page_title = "Dil Düzenle";
+        $dil_kodu = $code; // Buradaki $code $_GET['code'] oluyor, yani .htaccess'ten gelen parametre
+        $content_file = __DIR__ . "/modules/dil-yerellestirme/edit.php";
+        break;
+
+    case 'dil-yerellestirme-create':
+        $page_title = "Dil Oluştur";
+        $content_file = __DIR__ . "/modules/dil-yerellestirme/create.php";
         break;
 
     // Kullanıcı & Üyelik

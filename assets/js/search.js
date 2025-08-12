@@ -1,7 +1,15 @@
 const pages = [
-    { title: "Ayarlar / Sistem Ayarları", url: "sistem-ayarlari#sistemAyarlari" },
-    { title: "Ayarlar / Sosyal Medya", url: "sistem-ayarlari#sosyalMedya" },
-    { title: "Ayarlar / Türkçe Ayarlar", url: "sistem-ayarlari#turkceAyarlari" },
+    { title: "Sistem Ayarları", url: "sistem-ayarlari" },
+    { title: "Sistem Ayarları / Şirket Bilgileri", url: "sistem-ayarlari#sirketBilgileri" },
+    { title: "Sistem Ayarları / Sosyal Medya", url: "sistem-ayarlari#sosyalMedya" },
+    { title: "Sistem Ayarları / Türkçe Ayarlar", url: "sistem-ayarlari#turkceAyarlari" },
+    { title: "Sistem Ayarları / Anahtar Bilgileri", url: "yonetici-profili#anahtarBilgileri" },
+    { title: "Yönetici Profili", url: "yonetici-profili" },
+    { title: "Yönetici Profili / Menü Görünümü", url: "yonetici-profili#menuGorunumu" },
+    { title: "Yönetici Profili / Genel Bilgiler", url: "yonetici-profili#genelBilgiler" },
+    { title: "Yönetici Profili / 3. Parti Özelleştirmeler", url: "yonetici-profili#partiOzellestirmeler" },
+    { title: "Dil & Yerelleştirme", url: "dil-yerellestirme" },
+    { title: "Dil & Yerelleştirme / Dil Ekleme", url: "dil-yerellestirme/create" },
     { title: "Profilim", url: "profil" },
     { title: "Kontrol Paneli", url: "/admin" }
 ];

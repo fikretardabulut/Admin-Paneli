@@ -3,6 +3,8 @@
     RewriteBase /admin/
 
     # /admin/XYZ → admin/index.php?route=XYZ
+    RewriteRule ^dil-yerellestirme/edit/([a-z]{2})$ index.php?route=dil-yerellestirme-edit&code=$1 [L,QSA]
+    RewriteRule ^dil-yerellestirme/create$ index.php?route=dil-yerellestirme-create [L,QSA]
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^(.+)$ index.php?route=$1 [QSA,L]

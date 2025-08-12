@@ -13,6 +13,6 @@ const ckConfig = {
 };
 
 // Birden fazla editörü aynı config ile başlatma
-['editor1', 'editor2', 'editor3', 'editor4', 'editor5'].forEach(id => {
+['editor1', 'editor2', 'editor3', 'editor4', 'editor5', 'editor6', 'packageInfo', 'footerInfo', 'footerTopInfo'].forEach(id => {
     CKEDITOR.replace(id, ckConfig);
 });
