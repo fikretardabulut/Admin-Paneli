@@ -42,3 +42,7 @@
      color: #999;
      font-size: 15px;
  }
+
+ body {
+     background: #f1f6f9 !important;
+ }
