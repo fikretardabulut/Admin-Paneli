@@ -5,6 +5,15 @@
     # /admin/XYZ → admin/index.php?route=XYZ
     RewriteRule ^dil-yerellestirme/edit/([a-z]{2})$ index.php?route=dil-yerellestirme-edit&code=$1 [L,QSA]
     RewriteRule ^dil-yerellestirme/create$ index.php?route=dil-yerellestirme-create [L,QSA]
+
+    RewriteRule ^kullanici-yonetimi/edit/([a-zA-Z0-9_-]+)$ index.php?route=kullanici-yonetimi-edit&code=$1 [L,QSA]
+    RewriteRule ^kullanici-yonetimi/create$ index.php?route=kullanici-yonetimi-create [L,QSA]
+
+    RewriteRule ^urun-yonetimi/edit/([a-zA-Z0-9_-]+)$ index.php?route=urun-yonetimi-edit&code=$1 [L,QSA]
+    RewriteRule ^urun-yonetimi/create$ index.php?route=urun-yonetimi-create [L,QSA]
+    RewriteRule ^urun-yonetimi/gallery/([a-zA-Z0-9_-]+)$ index.php?route=urun-yonetimi-gallery&code=$1 [L,QSA]
+    
+
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^(.+)$ index.php?route=$1 [QSA,L]

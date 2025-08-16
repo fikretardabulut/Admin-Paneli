@@ -54,12 +54,6 @@
                 <div>Kullanıcı Yönetimi</div>
             </a>
         </li>
-        <li class="menu-item <?php echo ($route === 'ekip-yonetimi') ? 'active' : ''; ?>">
-            <a href="ekip-yonetimi" class="menu-link">
-                <i class="menu-icon tf-icons bx bx-group"></i>
-                <div>Ekip Yönetimi</div>
-            </a>
-        </li>
 
         <!-- Ödeme ve Ticaret -->
         <li class="menu-header small text-uppercase">

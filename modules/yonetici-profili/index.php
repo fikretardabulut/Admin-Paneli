@@ -31,37 +31,13 @@ ob_start();
                             </div>
                             <div class="col-md-4">
                                 <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="product_detail_active" type="checkbox"
-                                        id="productDetailActive">
-                                    <label class="form-check-label" for="productDetailActive">Ürün Detay Sayfası</label>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="row g-3 mb-3">
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
                                     <input class="form-check-input" name="seo_active" type="checkbox" id="seoActive">
                                     <label class="form-check-label" for="seoActive">SEO Optimizasyonu</label>
                                 </div>
                             </div>
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="payment_login_required" type="checkbox"
-                                        id="paymentLoginRequired">
-                                    <label class="form-check-label" for="paymentLoginRequired">Ödeme İçin Giriş
-                                        Zorunlu</label>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="single_file_no_detail" type="checkbox"
-                                        id="singleFileNoDetail">
-                                    <label class="form-check-label" for="singleFileNoDetail">Tek Dosyada Detay Sayfası
-                                        Gizle</label>
-                                </div>
-                            </div>
                         </div>
+
+
 
                         <div class="row g-3 mb-3">
                             <div class="col-md-4">
@@ -72,25 +48,6 @@ ob_start();
                                         Göster</label>
                                 </div>
                             </div>
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="google_translate" type="checkbox"
-                                        id="googleTranslate">
-                                    <label class="form-check-label" for="googleTranslate">Google Translate
-                                        Desteği</label>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="fish_icon_inactive_detail" type="checkbox"
-                                        id="fishIconInactiveDetail">
-                                    <label class="form-check-label" for="fishIconInactiveDetail">Detay Sayfası Pasifse
-                                        Balık Göster</label>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="row g-3 mb-3">
                             <div class="col-md-4">
                                 <div class="form-check form-switch mb-2">
                                     <input class="form-check-input" name="email_in_header" type="checkbox"
@@ -106,25 +63,11 @@ ob_start();
                                     <label class="form-check-label" for="referenceNoImage">Referanslar Resimsiz</label>
                                 </div>
                             </div>
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="product_description_expandable"
-                                        type="checkbox" id="productDescriptionExpandable">
-                                    <label class="form-check-label" for="productDescriptionExpandable">Ürün Açıklaması
-                                        Devam Edebilir</label>
-                                </div>
-                            </div>
+
                         </div>
 
                         <div class="row g-3 mb-3">
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="product_category_hide_menu_footer"
-                                        type="checkbox" id="productCategoryHideMenuFooter">
-                                    <label class="form-check-label" for="productCategoryHideMenuFooter">Ürün Kategorisi
-                                        Menü/Footer'da Gizle</label>
-                                </div>
-                            </div>
+
                             <div class="col-md-4">
                                 <div class="form-check form-switch mb-2">
                                     <input class="form-check-input" name="team_detail_active" type="checkbox"
@@ -135,38 +78,12 @@ ob_start();
                             </div>
                             <div class="col-md-4">
                                 <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="contact_form_active" type="checkbox"
-                                        id="contactFormActive">
-                                    <label class="form-check-label" for="contactFormActive">İletişim Formu</label>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="row g-3 mb-3">
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="search_page_active" type="checkbox"
-                                        id="searchPageActive">
-                                    <label class="form-check-label" for="searchPageActive">Arama Sayfası</label>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
                                     <input class="form-check-input" name="cookie_consent_active" type="checkbox"
                                         id="cookieConsentActive">
                                     <label class="form-check-label" for="cookieConsentActive">Çerez Onayı</label>
                                 </div>
                             </div>
-                            <div class="col-md-4">
-                                <div class="form-check form-switch mb-2">
-                                    <input class="form-check-input" name="contact_form_footer_active" type="checkbox"
-                                        id="contactFormFooterActive">
-                                    <label class="form-check-label" for="contactFormFooterActive">Alt Kısım İletişim
-                                        Formu</label>
-                                </div>
-                            </div>
                         </div>
-
                         <button type="submit" class="btn btn-primary">Kaydet</button>
                     </div>
                 </div>
@@ -229,16 +146,7 @@ ob_start();
                         <div class="row g-3 mb-3">
                             <div class="col-md-12">
                                 <label for="footerInfo" class="form-label">Sayfa Alt Bilgi</label>
-                                <textarea class="form-control" name="footer_info" id="footerInfo" rows="2"></textarea>
-                            </div>
-                        </div>
-
-                        <!-- Sayfa Alt Bilgi (Üst Kısım) -->
-                        <div class="row g-3 mb-3">
-                            <div class="col-md-12">
-                                <label for="footerTopInfo" class="form-label">Sayfa Alt Bilgi (Üst Kısım)</label>
-                                <textarea class="form-control" name="footer_top_info" id="footerTopInfo"
-                                    rows="2"></textarea>
+                                <textarea class="form-control ckeditor" name="footer_info" id="footerInfo" rows="2"></textarea>
                             </div>
                         </div>
 

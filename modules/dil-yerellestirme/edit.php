@@ -8,7 +8,7 @@ if (!$code) {
     exit;
 }
 
-// Örnek veri (normalde DB'den gelir)
+// Örnek: Dil bilgilerini diziden çekelim (gerçekte veritabanı kullanabilirsin)
 $diller = [
     'tr' => [
         'lang_name' => 'Türkçe',
@@ -25,16 +25,48 @@ $diller = [
             'footer_text' => 'Tüm hakları saklıdır.',
             'contact_us' => 'Bize Ulaşın'
         ], JSON_UNESCAPED_UNICODE)
-    ]
+    ],
+    'de' => [
+        'lang_name' => 'Almanca',
+        'lang_code' => 'de',
+        'region_code' => 'DE',
+        'locale' => 'de-DE',
+        'date_format' => 'dd.MM.yyyy',
+        'time_format' => 'HH:mm',
+        'currency' => 'EUR',
+        'number_format' => '1.234,56',
+        'status' => 'pasif',
+        'static_texts' => json_encode([
+            'welcome_message' => 'Willkommen',
+            'footer_text' => 'Alle Rechte vorbehalten.',
+            'contact_us' => 'Kontakt'
+        ], JSON_UNESCAPED_UNICODE)
+    ],
+    'en' => [
+        'lang_name' => 'İngilizce',
+        'lang_code' => 'en',
+        'region_code' => 'US',
+        'locale' => 'en-US',
+        'date_format' => 'MM/dd/yyyy',
+        'time_format' => 'hh:mm a',
+        'currency' => 'USD',
+        'number_format' => '1,234.56',
+        'status' => 'aktif',
+        'static_texts' => json_encode([
+            'welcome_message' => 'Welcome',
+            'footer_text' => 'All rights reserved.',
+            'contact_us' => 'Contact Us'
+        ], JSON_UNESCAPED_UNICODE)
+    ],
 ];
 
 if (!isset($diller[$code])) {
     echo "Geçersiz dil kodu.";
     exit;
 }
+$staticTexts = json_decode($dil['static_texts'], true) ?? [];
 
 $dil = $diller[$code];
-$staticTexts = json_decode($dil['static_texts'], true) ?? [];
 ?>
 
 <div class="container-xxl flex-grow-1 container-p-y">

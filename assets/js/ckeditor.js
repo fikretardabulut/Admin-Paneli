@@ -13,6 +13,8 @@ const ckConfig = {
 };
 
 // Birden fazla editörü aynı config ile başlatma
-['editor1', 'editor2', 'editor3', 'editor4', 'editor5', 'editor6', 'packageInfo', 'footerInfo', 'footerTopInfo'].forEach(id => {
-    CKEDITOR.replace(id, ckConfig);
+// Tüm class="ckeditor" alanlarını CKEditor ile başlat
+document.querySelectorAll('.ckeditor').forEach(el => {
+    CKEDITOR.replace(el, ckConfig);
 });
+

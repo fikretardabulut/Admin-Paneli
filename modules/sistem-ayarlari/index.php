@@ -249,21 +249,21 @@ ob_start();
                         <div class="row g-3 mb-3">
                             <div class="col-md-12">
                                 <label for="inputLinkedin" class="form-label">Kurumsal Bilgi</label>
-                                <textarea class="form-control" id="editor1" rows="2"
+                                <textarea class="form-control ckeditor" id="kurumsalBilgi" rows="2"
                                     aria-describedby="helpAdres"></textarea>
                             </div>
                         </div>
                         <div class="row g-3 mb-3">
                             <div class="col-md-12">
                                 <label for="inputLinkedin" class="form-label">Karşılama Mesajı</label>
-                                <textarea class="form-control" id="editor2" rows="2"
+                                <textarea class="form-control ckeditor" id="karsilamaMesaji" rows="2"
                                     aria-describedby="helpAdres"></textarea>
                             </div>
                         </div>
                         <div class="row g-3 mb-3">
                             <div class="col-md-12">
                                 <label for="inputLinkedin" class="form-label">Çerez Politikası</label>
-                                <textarea class="form-control" id="editor3" rows="2"
+                                <textarea class="form-control ckeditor" id="cerezPolitikasi" rows="2"
                                     aria-describedby="helpAdres"></textarea>
                             </div>
                         </div>

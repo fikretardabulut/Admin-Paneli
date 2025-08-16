@@ -40,6 +40,18 @@ switch ($route) {
         $page_title = "Kullanıcı Yönetimi";
         $content_file = __DIR__ . "/modules/kullanici-yonetimi/index.php";
         break;
+
+    case 'kullanici-yonetimi-edit':
+        $page_title = "Kullanıcı Düzenle";
+        $kullanici_id = $id; // Buradaki $code $_GET['code'] oluyor, yani .htaccess'ten gelen parametre
+        $content_file = __DIR__ . "/modules/kullanici-yonetimi/edit.php";
+        break;
+
+    case 'kullanici-yonetimi-create':
+        $page_title = "Kullanıcı Oluştur";
+        $content_file = __DIR__ . "/modules/kullanici-yonetimi/create.php";
+        break;
+
     case 'ekip-yonetimi':
         $page_title = "Ekip Yönetimi";
         $content_file = __DIR__ . "/modules/ekip-yonetimi/index.php";
@@ -54,6 +66,23 @@ switch ($route) {
         $page_title = "Ürün Yönetimi";
         $content_file = __DIR__ . "/modules/urun-yonetimi/index.php";
         break;
+
+    case 'urun-yonetimi-edit':
+        $page_title = "Ürün Düzenle";
+        $urun_id = $id; // Buradaki $code $_GET['code'] oluyor, yani .htaccess'ten gelen parametre
+        $content_file = __DIR__ . "/modules/urun-yonetimi/edit.php";
+        break;
+
+    case 'urun-yonetimi-create':
+        $page_title = "Ürün Oluştur";
+        $content_file = __DIR__ . "/modules/urun-yonetimi/create.php";
+        break;
+    case 'urun-yonetimi-gallery':
+        $page_title = "Ürün Galeri";
+        $urun_id = $id; // Buradaki $code $_GET['code'] oluyor, yani .htaccess'ten gelen parametre
+        $content_file = __DIR__ . "/modules/urun-yonetimi/gallery.php";
+        break;
+
     case 'urun-kategorileri':
         $page_title = "Ürün Kategorileri";
         $content_file = __DIR__ . "/modules/urun-kategorileri/index.php";
