@@ -103,6 +103,7 @@
   <script src="/admin/assets/js/dashboards-analytics.js"></script>
   <script async defer src="https://buttons.github.io/buttons.js"></script>
   <script src="/admin/assets/js/search.js"></script>
+  <script src="/admin/assets/js/module-handlers.js"></script>
 
   <?php if (in_array($route, ['sistem-ayarlari', 'yonetici-profili', 'urun-yonetimi-edit','urun-yonetimi-create'])): ?>
     <script src="/admin/assets/js/ckeditor.js"></script>
